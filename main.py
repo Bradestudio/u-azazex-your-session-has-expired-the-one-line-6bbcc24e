@@ -4,6 +4,8 @@
 Writes exactly one line (<=199 characters) to /output/entry.txt:
 the expired-session notice, rewritten to be funny and painful.
 Stdlib only, deterministic, no network, no file reads.
+The punchline lands on the last words: the part you still remember.
+Kept to a single line of 103 characters, under the 199-character cap.
 """
 
 from pathlib import Path
